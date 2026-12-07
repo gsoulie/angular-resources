@@ -19,7 +19,8 @@
 # Claude code
 
 * [CLAUDE.md Sections utiles](https://github.com/gsoulie/angular-resources/tree/master/ai/claude/claude.md)
-* [Permissions - settings.json](https://github.com/gsoulie/angular-resources/tree/master/ai/claude/settings/settings.json)       
+* [Permissions - settings.json](https://github.com/gsoulie/angular-resources/tree/master/ai/claude/settings/settings.json)
+* [Commandes utiles](https://github.com/gsoulie/angular-resources/tree/master/ai/claude/commandes.md)     
 
 # Github Spec Kit
 
