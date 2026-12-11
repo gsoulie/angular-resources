@@ -10,6 +10,7 @@
 * [Modes de raisonnement](#modes-de-raisonnement)
 * [Hooks](#hooks)
 * [Skills](#skills)
+* [Agent team](#agent-team)     
 * [Sub-agents](#sub-agents)
 * [Debugging](#debugging)
 * [Bonnes pratiques générales](#bonnes-pratiques-générales)    
@@ -802,6 +803,22 @@ La norme ouverte suggère d'organiser votre répertoire de compétences comme su
 * 
 Ensuite, dans SKILL.md, insérez un lien vers les fichiers de support en fournissant des instructions claires sur le moment où les charger.
 
+# Agent team
+
+Un subagent simple ne parle qu'avec claude, pas aux autres agents. Dans une team de subagent, les subagents se parlent entre eux.
+
+Pour autoriser les agent teams à travailler entre eux et désactivez l’isolation, ajouter les paramètres suivants dans le fichier *settings.json* :
+````
+"env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  },
+  "worktree": { "bgIsolation": "none" },
+````
+
+*Exemple de prompt agent team*
+````
+Crée 3 membres d’équipe pour examiner ma codebase : sécurité, performances et documentation. Fais-les partager leurs constats, contester les priorités des autres, puis produire un plan d’action commun.
+````
 
 # Sub-agents
 
